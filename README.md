@@ -1,6 +1,6 @@
 > "If you know the way broadly, you will see it in all things"
 
-# Hamdi Tekci — Backend Developer & Cybersecurity Student
+# Hamdi Tekci -
 
 Computer Science student at Farmingdale State College focused on backend development, distributed systems, and applied cybersecurity.
 
