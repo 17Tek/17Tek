@@ -1,3 +1,4 @@
+<p align="center"><img src="B-pixel-build.gif" width="200"></p>
 > "If you know the way broadly, you will see it in all things"
 
 # Hamdi Tekci
