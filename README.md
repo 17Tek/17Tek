@@ -3,8 +3,7 @@
 # Hi, I'm Hamdi Tekci
 
 Computer Science student at **Farmingdale State College – SUNY** (B.S. expected May 2028, minors in Applied Mathematics & Data Science).
-I build backend systems in Java and Spring Boot, and I'm into cybersecurity. I like explaining how technical things work in plain language.
-
+I build backend systems in Java and Spring Boot, and I'm into cybersecurity.
 🎯 **Looking for:** Summer 2027 software engineering or security internships. NYC / Long Island, remote, or willing to relocate.
 📫 hamditekci2@gmail.com · [LinkedIn](https://www.linkedin.com/in/hamdi-tekci)
 
