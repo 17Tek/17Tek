@@ -1,8 +1,12 @@
 > "If you know the way broadly, you will see it in all things"
 
-# Hamdi Tekci -
+# Hi, I'm Hamdi Tekci
 
-Computer Science student at Farmingdale State College focused on backend development, distributed systems, and applied cybersecurity.
+Computer Science student at **Farmingdale State College – SUNY** (B.S. expected May 2028, minors in Applied Mathematics & Data Science).
+I build backend systems in Java and Spring Boot, and I'm into cybersecurity. I like explaining how technical things work in plain language.
+
+🎯 **Looking for:** Summer 2027 software engineering or security internships. NYC / Long Island, remote, or willing to relocate.
+📫 hamditekci2@gmail.com · [LinkedIn](https://www.linkedin.com/in/hamdi-tekci)
 
 ---
 
@@ -12,9 +16,9 @@ Computer Science student at Farmingdale State College focused on backend develop
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Unity](https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![AWS](https://img.shields.io/badge/AWS_EC2-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
@@ -22,25 +26,43 @@ Computer Science student at Farmingdale State College focused on backend develop
 
 ## 🚀 Projects
 
-- [ExoPlanet Visualizer](https://github.com/17Tek/Exoplanet-Visualizer) — Analytical dashboard for exploring NASA exoplanet data. Filter by planet type, size, and habitability and jump to the NASA archive for raw data. Built with Spring Boot, PostgreSQL, and JavaFX. `Spring Boot` `PostgreSQL` `JavaFX`
+### [Exoplanet Visualizer](https://github.com/17Tek/Exoplanet-Visualizer)
+**In plain English:** a dashboard for exploring the 6,000+ planets NASA has found outside our solar system. Pick a random planet and see its solar system, or filter by planet type, how it was discovered, and whether it could support life.
+**Under the hood:** layered Spring Boot app (controllers, services, repositories) over a PostgreSQL database, with a JavaFX interface.
+`Java` `Spring Boot` `PostgreSQL` `JavaFX`
 
-- [Coding Hour Logger](https://github.com/17Tek/coding-hour-logger) — REST API for tracking daily coding sessions. A compact Spring Boot app demonstrating REST design, JPA, and persistence patterns. `Spring Boot` `PostgreSQL` `REST API` `JPA`
+### [Coding Hour Logger](https://github.com/17Tek/coding-hour-logger)
+**In plain English:** a log for programming time. Record how long you coded, in what language, and on which project, then look back at your history.
+**Under the hood:** REST API built with Spring Boot and Spring Data JPA, storing sessions in PostgreSQL.
+`Java` `Spring Boot` `REST API` `PostgreSQL`
 
-- [starfield-timer](https://github.com/17Tek/starfield-timer) — Transparent hyprland applicaton, functions include: Timer going up or down, from either 0 or a set time. Aesthetic Functions: I wanted a creative and different look than a simple looking count down, I included color changes and the two current themes of 1 (functions intersecting across the star field) and 2 (A gravity vortex pulling each particle to the center of the window) `Python` `CLI` `Timer`
+### Planet Sandbox (team project)
+**In plain English:** a sandbox-style game built by a team of 5. I built the login system and the connection to the database that saves each player's data.
+**Under the hood:** token-based sign-up, login and session handling through the Firebase Auth REST API, with data in Firestore. JavaFX front end.
+`Java` `JavaFX` `Firebase` `Teamwork`
 
-- [leetcanvas](https://github.com/17Tek/leetcanvas) — Transparent floating drawing canvas for Hyprland built with Quickshell. `QML` `Linux` `Wayland`
+### AWS Honeypot
+**In plain English:** I set up a decoy server on the internet to see who tries to break in. In 24 hours it recorded 75+ attacks from the US, China, Mexico, Germany and elsewhere: password-guessing bots, port scans and exploit attempts.
+**Under the hood:** T-Pot on an AWS EC2 instance (Debian 11), monitored through its Kibana dashboard. *(Notes aren't in a public repo.)*
+`AWS EC2` `Linux` `T-Pot` `Threat Intelligence`
 
-- AWS EC2 Honeypot — Deployed T-Pot on Debian 11 (AWS Tokyo). Observed inbound SSH brute force, port scans, and exploit attempts. `AWS EC2` `T-Pot` `Threat Intelligence` (notes and artifacts are not in a public repo)
+### [starfield-timer](https://github.com/17Tek/starfield-timer)
+**In plain English:** a terminal timer and stopwatch that's nice to look at, and also a time tracker. Waves across a starfield show the passing seconds and minutes, and you can log what you worked on and review your hours.
+`Python` `CLI`
 
-- Planet Simulator — Planet simulation game, worked with a total of 5 developers to produce the art work, animations, database, and much more. I worked mostly on the authentication system utilizing Firebase to store and retrieve essential program data. 
+### [leetcanvas](https://github.com/17Tek/leetcanvas)
+**In plain English:** a see-through drawing board that floats over your screen, for sketching algorithms (arrays, pointers, graphs) on top of the problem you're solving.
+`QML` `Linux` `Wayland`
+
 ---
 
-## 📜 Certifications
+## 🏆 Certifications & Awards
 
 ![Security+](https://img.shields.io/badge/CompTIA_Security%2B-Certified-2bbc8a?style=for-the-badge)
 
-CompTIA Security+ 
----
+- **CompTIA Security+** (Aug 2026)
+- **Best UX**, Google Developer Groups AI Track, RamHack Hackathon (Apr 2026)
+- Member, Cybersecurity Club
 
 ## 📫 Contact
 
